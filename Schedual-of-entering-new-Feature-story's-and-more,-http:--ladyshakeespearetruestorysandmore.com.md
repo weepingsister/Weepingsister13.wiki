@@ -1,0 +1,3 @@
+I will be changing, adding new Feature Story's,- Sheer Poetry every, 2 weeks. I will let you know, what the Feature story, who it will be, about next? Sheer Poetry, is now Featuring the Poem, of "Edgar Allen Poe, - "The Raven " I'll be Lurking, for you! "Nevermore," Lady Shakespeare 11/19/2016 
+
+Catch me, on Yhoo -Twitter- Google -Facebook Tag! Your it! Lady Shakespeare, Remember, I'll be Lurking for you? "Nevermore" Lady Shakespeare. 11/19/2016 email weepingsister13@yahoo.com
